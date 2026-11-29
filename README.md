@@ -11,8 +11,7 @@ controller executes those commands in CARLA.
 **For experimental results, figures, collision outcomes and performance
 comparisons, please refer to the article.** Historical experimental records,
 processed datasets, result figures and internal audits are not distributed here.
-This repository provides implementation materials, not an independently
-reproducible release of the article's numerical results.
+
 
 ## Requirements
 
