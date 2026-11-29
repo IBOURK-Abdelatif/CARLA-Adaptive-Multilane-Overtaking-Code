@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Town04 Route Review</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Town04 Route Review</h1>
+        <p class="subtext">Phase 3 human-in-the-loop route qualification dashboard</p>
+      </div>
+      <div class="topbar-actions">
+        <button id="export-json-btn" type="button">Export JSON</button>
+        <button id="export-csv-btn" type="button">Export CSV</button>
+        <button id="export-summary-btn" type="button">Export Summary</button>
+        <label class="import-label" for="import-json-input">Import JSON</label>
+        <input id="import-json-input" type="file" accept=".json">
+        <button id="reset-reviews-btn" type="button" class="danger">Reset Review Data</button>
+      </div>
+    </header>
+
+    <section class="summary-card">
+      <div id="summary-metrics" class="summary-metrics"></div>
+      <div class="progress-row">
+        <div class="progress-track">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <span id="progress-label" class="progress-label"></span>
+      </div>
+    </section>
+
+    <main class="layout">
+      <aside class="left-panel">
+        <section class="panel-card">
+          <h2>Filters</h2>
+          <div class="control-stack">
+            <label>
+              View
+              <select id="route-filter"></select>
+            </label>
+            <label>
+              Sort by
+              <select id="route-sort"></select>
+            </label>
+            <label>
+              Search
+              <input id="route-search" type="search" placeholder="Route ID">
+            </label>
+          </div>
+        </section>
+        <section class="panel-card route-list-card">
+          <div class="route-list-header">
+            <h2>Routes</h2>
+            <span id="route-count-label" class="pill neutral">0</span>
+          </div>
+          <div id="route-list" class="route-list"></div>
+        </section>
+      </aside>
+
+      <section class="main-panel">
+        <section class="panel-card map-toolbar-card">
+          <div class="map-toolbar">
+            <div id="layer-toggles" class="layer-toggles"></div>
+            <div class="map-actions">
+              <button id="reset-view-btn" type="button">Reset View</button>
+              <button id="fullscreen-btn" type="button">Full Screen</button>
+              <a id="download-svg-link" href="#" download>SVG</a>
+              <a id="download-png-link" href="#" download>PNG</a>
+            </div>
+          </div>
+        </section>
+        <section id="map-card" class="panel-card map-card">
+          <div id="map-empty-state" class="empty-state">Select a route to view its map.</div>
+          <div id="map-container" class="map-container"></div>
+        </section>
+      </section>
+
+      <aside class="right-panel">
+        <section class="panel-card">
+          <h2>Automatic Facts</h2>
+          <div id="route-facts" class="facts-grid"></div>
+        </section>
+
+        <section class="panel-card">
+          <div class="section-header">
+            <h2>Manual Review</h2>
+            <button id="copy-command-btn" type="button">Copy CARLA Command</button>
+          </div>
+          <div class="control-stack">
+            <label>
+              Decision
+              <select id="manual-decision"></select>
+            </label>
+            <label>
+              Difficulty
+              <select id="manual-difficulty"></select>
+            </label>
+            <label>
+              Reviewer
+              <input id="manual-reviewer" type="text" value="Abdelatif">
+            </label>
+            <label>
+              Confidence
+              <select id="manual-confidence"></select>
+            </label>
+            <label id="duplicate-decision-group">
+              Duplicate decision
+              <select id="manual-duplicate-decision"></select>
+            </label>
+          </div>
+          <fieldset class="challenge-fieldset">
+            <legend>Primary challenges</legend>
+            <div id="challenge-checkboxes" class="challenge-grid"></div>
+          </fieldset>
+          <label>
+            Reviewer comment
+            <textarea id="manual-comment" rows="5" placeholder="Add the review rationale here."></textarea>
+          </label>
+          <div id="validation-message" class="validation-message"></div>
+          <button id="save-review-btn" type="button" class="primary wide">Save Review Entry</button>
+        </section>
+
+        <section class="panel-card">
+          <h2>Review History</h2>
+          <div id="review-history" class="history-list"></div>
+        </section>
+
+        <section class="panel-card rubric-card">
+          <h2>Rubric</h2>
+          <div class="rubric-block">
+            <h3>Accept when</h3>
+            <ul>
+              <li>The path is understandable and reproducible.</li>
+              <li>At least one useful overtaking corridor exists.</li>
+              <li>The route adds experimental diversity.</li>
+              <li>The route is not an unnecessary near-duplicate.</li>
+            </ul>
+          </div>
+          <div class="rubric-block">
+            <h3>Reject when</h3>
+            <ul>
+              <li>The route is technically valid but experimentally unhelpful.</li>
+              <li>Actor placement is impractical or the route is too broad.</li>
+              <li>Visual inspection shows the route is still not useful.</li>
+            </ul>
+          </div>
+          <div class="rubric-block">
+            <h3>Difficulty note</h3>
+            <p>HARD means difficult but valid. HARD does not mean technically broken.</p>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

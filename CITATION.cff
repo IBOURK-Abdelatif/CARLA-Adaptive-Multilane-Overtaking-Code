@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Code accompanying the manuscript. Refer to the article for experimental results; no publication identifier is asserted here."
+title: "Adaptive Multilane Overtaking Using a Route Relative Rule Based Framework in CARLA"
+type: software
+authors:
+  - family-names: IBOURK
+    given-names: Abdelatif
+  - family-names: ENNADAFY
+    given-names: Hamza
+  - family-names: NISSABOURI
+    given-names: Salah
+  - family-names: BELOUAGGADIA
+    given-names: Naoual

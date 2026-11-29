@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+artifacts/
+results/
+data/
+experiments/
+analysis/
+provenance/
+media/
+*.log
+*.zip
+.DS_Store

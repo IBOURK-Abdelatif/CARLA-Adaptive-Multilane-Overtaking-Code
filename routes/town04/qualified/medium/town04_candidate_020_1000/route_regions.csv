@@ -1,0 +1,9 @@
+﻿collection,end_distance_m,end_index,length_m,note,segment_type,start_distance_m,start_index
+no_overtake,734.079,275,139.690,junction_zone,NO_OVERTAKE_REGION,594.389,223
+no_overtake,950.348,361,136.390,junction_zone,NO_OVERTAKE_REGION,813.958,306
+no_overtake,1000.330,385,0.000,junction_zone,NO_OVERTAKE_REGION,1000.33,381
+no_overtake,811.458,305,74.681,short_valid_window,SHORT_CORRIDOR_WINDOW,736.777,276
+no_overtake,997.830,380,44.982,short_valid_window,SHORT_CORRIDOR_WINDOW,952.848,362
+junction,734.079,275,139.690,,JUNCTION_REGION,594.389,223
+junction,950.348,361,136.390,,JUNCTION_REGION,813.958,306
+junction,1000.330,430,0.000,,JUNCTION_REGION,1000.33,381

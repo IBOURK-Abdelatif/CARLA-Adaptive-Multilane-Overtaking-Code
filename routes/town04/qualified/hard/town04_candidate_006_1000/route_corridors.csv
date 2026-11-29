@@ -1,0 +1,3 @@
+﻿start_distance_m,end_distance_m,length_m,minimum_lane_count,traffic_light_free,junction_free
+0.0,691.41,691.41,4,True,True
+881.712,1049.212,167.5,4,True,True

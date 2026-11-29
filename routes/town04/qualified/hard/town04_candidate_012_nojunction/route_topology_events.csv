@@ -1,0 +1,2 @@
+﻿event_type,start_distance_m,end_distance_m,start_index,end_index,road_id,section_id,lane_id,note
+ROAD_CHANGE,19.425,22.144,8,9,45,0,-4,6->45

@@ -1,0 +1,3 @@
+# Install the matching CARLA 0.9.15 Python API separately for live experiments.
+numpy==1.24.4
+matplotlib==3.7.5

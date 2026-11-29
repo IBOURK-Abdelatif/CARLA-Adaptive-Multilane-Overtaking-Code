@@ -1,0 +1,329 @@
+{
+  "provenance": "Current source constants; not verified historical gains",
+  "assignments": [
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 42,
+      "assignment": "self.integral = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 43,
+      "assignment": "self.previous_error = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 48,
+      "assignment": "self.integral = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 49,
+      "assignment": "self.previous_error = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 70,
+      "assignment": "self.speed_pid = PIDController(0.42, 0.03, 0.03, dt, output_limits=(-1.0, 1.0))",
+      "value": {
+        "constructor": "PIDController",
+        "kp": 0.42,
+        "ki": 0.03,
+        "kd": 0.03,
+        "dt": "runner timestep"
+      }
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 71,
+      "assignment": "self.steer_pid = PIDController(0.72, 0.00, 0.04, dt, output_limits=(-1.0, 1.0))",
+      "value": {
+        "constructor": "PIDController",
+        "kp": 0.72,
+        "ki": 0.0,
+        "kd": 0.04,
+        "dt": "runner timestep"
+      }
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 72,
+      "assignment": "self.previous_steer = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 73,
+      "assignment": "self.max_steer_delta = 0.072",
+      "value": 0.072
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 74,
+      "assignment": "self.lane_center_gain = 0.30",
+      "value": 0.3
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 75,
+      "assignment": "self.last_heading_error_rad = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 76,
+      "assignment": "self.last_cross_track_error_m = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 77,
+      "assignment": "self.last_cross_track_correction_rad = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 78,
+      "assignment": "self.last_raw_steer = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 79,
+      "assignment": "self.last_smoothed_steer = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 86,
+      "assignment": "self.previous_steer = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 87,
+      "assignment": "self.last_heading_error_rad = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 88,
+      "assignment": "self.last_cross_track_error_m = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 89,
+      "assignment": "self.last_cross_track_correction_rad = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 90,
+      "assignment": "self.last_raw_steer = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 91,
+      "assignment": "self.last_smoothed_steer = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/control.py",
+      "line": 157,
+      "assignment": "self.last_cross_track_correction_rad = 0.0",
+      "value": 0.0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 146,
+      "assignment": "self.stuck_ticks = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 147,
+      "assignment": "self.follow_gap_violation_count = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 148,
+      "assignment": "self.invalid_direct_return_blocked_count = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 149,
+      "assignment": "self.merge_stabilization_ticks = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 150,
+      "assignment": "self.merge_stabilizing_lane_id = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 151,
+      "assignment": "self.merge_stabilizing_from_state = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 152,
+      "assignment": "self.last_lane_change_needed = False",
+      "value": false
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 153,
+      "assignment": "self.last_maneuver_target_lane_id = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 154,
+      "assignment": "self.last_maneuver_state = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 160,
+      "assignment": "self.stuck_ticks = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 161,
+      "assignment": "self.follow_gap_violation_count = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 162,
+      "assignment": "self.invalid_direct_return_blocked_count = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 163,
+      "assignment": "self.merge_stabilization_ticks = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 164,
+      "assignment": "self.merge_stabilizing_lane_id = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 165,
+      "assignment": "self.merge_stabilizing_from_state = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 166,
+      "assignment": "self.last_lane_change_needed = False",
+      "value": false
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 167,
+      "assignment": "self.last_maneuver_target_lane_id = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 168,
+      "assignment": "self.last_maneuver_state = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 308,
+      "assignment": "self.stuck_ticks = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 648,
+      "assignment": "self.merge_stabilization_ticks = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 649,
+      "assignment": "self.merge_stabilizing_lane_id = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 650,
+      "assignment": "self.merge_stabilizing_from_state = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 660,
+      "assignment": "self.merge_stabilization_ticks = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 661,
+      "assignment": "self.merge_stabilizing_lane_id = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 662,
+      "assignment": "self.merge_stabilizing_from_state = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 671,
+      "assignment": "self.merge_stabilizing_lane_id = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 672,
+      "assignment": "self.merge_stabilizing_from_state = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 680,
+      "assignment": "self.last_maneuver_target_lane_id = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 681,
+      "assignment": "self.last_maneuver_state = None",
+      "value": null
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 959,
+      "assignment": "self.stuck_ticks = 0",
+      "value": 0
+    },
+    {
+      "file": "legacy_reference_multi_overtake_scenario/overtaking/execution.py",
+      "line": 966,
+      "assignment": "self.stuck_ticks = 0",
+      "value": 0
+    }
+  ]
+}

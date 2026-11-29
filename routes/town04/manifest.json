@@ -1,0 +1,17 @@
+{
+  "route_bank_id": "article_review_snapshot",
+  "accepted_route_ids": [
+    "town04_candidate_003_1000",
+    "town04_candidate_006_1000",
+    "town04_candidate_012_nojunction",
+    "town04_candidate_016",
+    "town04_candidate_020",
+    "town04_candidate_020_1000",
+    "town04_candidate_026",
+    "town04_candidate_026_1000",
+    "town04_candidate_028",
+    "town04_candidate_028_1000"
+  ],
+  "route_count": 10,
+  "review_version": "current artifact snapshot; historical equivalence unverified"
+}

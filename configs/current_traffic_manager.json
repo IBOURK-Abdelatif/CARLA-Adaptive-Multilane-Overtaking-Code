@@ -1,0 +1,4 @@
+{
+  "provenance": "Current runner constructor; historical realization is documented in raw plans/assignments",
+  "source_expression": "TrafficManagerConfig(\n            port=int(args.tm_port),\n            synchronous_mode=True,\n            seed=int(args.seed),\n            hybrid_physics_enabled=False,\n            hybrid_physics_radius_m=70.0,\n            automatic_lane_change=bool(profile.automatic_lane_change),\n            global_speed_difference_percentage_min=0.0,\n            global_speed_difference_percentage_max=0.0,\n            follow_distance_m=8.0,\n            ignore_lights_percentage=0.0,\n            ignore_signs_percentage=0.0,\n        )"
+}
